@@ -7,7 +7,7 @@
 > Do software ao *mundo físico*: aplicações web de alta performance, infraestrutura de redes, automações e sistemas embarcados.
 
 <a href="https://douglasgusmao.navalhaapp.tech/" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_Portfólio-douglasgusmao.dev-8b5cf6?style=for-the-badge&labelColor=1a1a2e" alt="Portfólio" />
+  <img src="https://img.shields.io/badge/Portfolio-douglasgusmao.dev-8b5cf6?style=for-the-badge&labelColor=1a1a2e" alt="Portfólio" />
 </a>
 
 <br /><br />
@@ -24,7 +24,7 @@
 
 <br /><br />
 
-<img src="https://img.shields.io/badge/🟢_Disponível_para_vagas_de_TI_e_projetos-1a1a2e?style=for-the-badge&labelColor=0d1117&color=22c55e" alt="Disponível para projetos" />
+<img src="https://img.shields.io/badge/Disponivel_para_vagas_de_TI_e_projetos-1a1a2e?style=for-the-badge&labelColor=0d1117&color=22c55e" alt="Disponível para projetos" />
 
 </div>
 
@@ -40,10 +40,10 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e **Analista de Su
 
 ### O que eu faço
 
-- 🖥️ **Full Stack** — Aplicações web com Next.js, React, TypeScript, Node.js, NestJS, PostgreSQL e Prisma
-- 🌐 **Infraestrutura** — Redes com MikroTik (RouterOS), equipamentos Intelbras e CFTV Hikvision
-- 🔌 **IoT e embarcados** — Prototipagem e firmware com ESP32 e Arduino, usando PlatformIO
-- 🐧 **Ambiente** — Linux Mint no dia a dia e Obsidian para organizar o conhecimento
+- **Full Stack** — Aplicações web com Next.js, React, TypeScript, Node.js, NestJS, PostgreSQL e Prisma
+- **Infraestrutura** — Redes com MikroTik (RouterOS), equipamentos Intelbras e CFTV Hikvision
+- **IoT e embarcados** — Prototipagem e firmware com ESP32 e Arduino, usando PlatformIO
+- **Ambiente** — Linux Mint no dia a dia e Obsidian para organizar o conhecimento
 
 </td>
     <td width="40%" align="center" valign="middle">
@@ -67,7 +67,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e **Analista de Su
 
 ## Projetos em destaque
 
-### 🪒 [Navalha.app](https://demo.navalhaapp.tech/dashboard) — SaaS de gestão para barbearias
+### [Navalha.app](https://demo.navalhaapp.tech/dashboard) — SaaS de gestão para barbearias
 
 > Gestão completa: da agenda ao caixa. O cliente agenda pelo link da barbearia. A equipe gerencia atendimentos, clientes, pacotes e finanças pelo painel.
 
@@ -79,7 +79,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e **Analista de Su
 <div align="center">
 
 <a href="https://demo.navalhaapp.tech/dashboard" target="_blank">
-  <img src="https://img.shields.io/badge/Abrir_demo_↗-8b5cf6?style=for-the-badge&labelColor=1a1a2e" alt="Demo Navalha.app" />
+  <img src="https://img.shields.io/badge/Abrir_demo-8b5cf6?style=for-the-badge&labelColor=1a1a2e" alt="Demo Navalha.app" />
 </a>
 
 </div>
@@ -91,7 +91,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e **Analista de Su
 </p>
 
 <details>
-<summary><b>📸 Ver capturas de tela</b></summary>
+<summary><b>Ver capturas de tela</b></summary>
 <br />
 
 | Agendamentos | Clientes | Finanças |
@@ -104,7 +104,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e **Analista de Su
 
 ---
 
-### 🍽️ Tô Brocado — Cardápio Digital *(em desenvolvimento)*
+### Tô Brocado — Cardápio Digital *(em desenvolvimento)*
 
 > Sistema para restaurantes receberem pedidos de entrega e retirada pelo cardápio online. A primeira versão prevê acompanhamento do pedido, confirmação manual de Pix e controle financeiro.
 
@@ -114,27 +114,27 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e **Analista de Su
 
 ---
 
-### 🌐 [DrewaWeb](https://drewaweb.navalhaapp.tech/) — Mais projetos
+### [DrewaWeb](https://drewaweb.navalhaapp.tech/) — Mais projetos
 
 > Confira outros trabalhos e soluções desenvolvidas.
 
 <a href="https://drewaweb.navalhaapp.tech/" target="_blank">
-  <img src="https://img.shields.io/badge/Ver_outros_trabalhos_na_DrewaWeb_↗-8b5cf6?style=for-the-badge&labelColor=1a1a2e" alt="DrewaWeb" />
+  <img src="https://img.shields.io/badge/Ver_outros_trabalhos_na_DrewaWeb-8b5cf6?style=for-the-badge&labelColor=1a1a2e" alt="DrewaWeb" />
 </a>
 
 ---
 
 ## Tecnologias
 
-### 🌐 Web & Dados
+### Web & Dados
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,nestjs,tailwind,postgres,mysql,prisma,docker&perline=13" alt="Web e dados" />
 
-### 🛠️ Ferramentas
+### Ferramentas
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux&perline=12" alt="Ferramentas" />
 
-### 🌐 Redes & Segurança Eletrônica
+### Redes & Segurança Eletrônica
 
 <table>
   <tr>
@@ -159,7 +159,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e **Analista de Su
   </tr>
 </table>
 
-### 🔌 IoT & Embarcados
+### IoT & Embarcados
 
 <table>
   <tr>
@@ -178,7 +178,7 @@ Para ativar: troque DOUGLASWEB-DG pelo seu usuário se necessário
 e apague a linha de abertura e fechamento deste comentário.
 ═══════════════════════════════════════════════════════════════
 
-## 📊 Estatísticas no GitHub
+## Estatísticas no GitHub
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=DOUGLASWEB-DG&show_icons=true&theme=transparent&hide_border=true&title_color=8b5cf6&icon_color=8b5cf6&text_color=c9d1d9" alt="Estatísticas" />
@@ -209,7 +209,7 @@ e apague a linha de abertura e fechamento deste comentário.
     </td>
     <td align="center">
       <a href="https://douglasgusmao.navalhaapp.tech/" target="_blank">
-        <img src="https://img.shields.io/badge/Portfólio-8b5cf6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfólio" />
+        <img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfólio" />
       </a>
       <br /><sub>Visite meu site</sub>
     </td>
